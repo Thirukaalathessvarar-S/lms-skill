@@ -1,0 +1,7 @@
+# Private: database project details
+lms-neon/
+
+# Has its own repo
+lms-color-palette/
+
+.env*
